@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="338.4pt" viewBox="0 0 576 338.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 338.4
+L 576 338.4
+L 576 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 192.96 277.488
+L 555.84 277.488
+L 555.84 60.912
+L 192.96 60.912
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 192.96 277.488
+L 192.96 60.912
+" clip-path="url(#pdf94d1ff81)" style="fill: none; stroke: #e4e9ed; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536671" x="192.96" y="289.946008" transform="rotate(-0 192.96 289.946008)">0.0×</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 271.846957 277.488
+L 271.846957 60.912
+" clip-path="url(#pdf94d1ff81)" style="fill: none; stroke: #e4e9ed; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536671" x="271.846957" y="289.946008" transform="rotate(-0 271.846957 289.946008)">0.5×</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 350.733913 277.488
+L 350.733913 60.912
+" clip-path="url(#pdf94d1ff81)" style="fill: none; stroke: #e4e9ed; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536671" x="350.733913" y="289.946008" transform="rotate(-0 350.733913 289.946008)">1.0×</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 429.62087 277.488
+L 429.62087 60.912
+" clip-path="url(#pdf94d1ff81)" style="fill: none; stroke: #e4e9ed; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536671" x="429.62087" y="289.946008" transform="rotate(-0 429.62087 289.946008)">1.5×</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536671" x="374.4" y="303.446672" transform="rotate(-0 374.4 303.446672)">C++ CUB time / cuda.coop.cutlass time  ·  1.00× matches C++, higher is faster</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9"/>
+     <g id="text_6">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(84.039609 86.789254)">Warp sum · int16 / int32</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(68.225625 96.991578)">128 chained rounds, SM120</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10"/>
+     <g id="text_7">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(106.187422 115.551007)">Warp sum · float32</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(68.225625 125.753331)">128 chained rounds, SM120</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11"/>
+     <g id="text_8">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(57.458516 144.31276)">Block raking sum · 128–1,024t</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(88.762422 154.515084)">int32 &amp; float32, SM120</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12"/>
+     <g id="text_9">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(67.743516 173.074513)">58-workload collective suite</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(52.242969 183.276837)">all 11 families, SM120 &amp; SM121</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13"/>
+     <g id="text_10">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(77.457422 201.836266)">4-op shared TempStorage</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(22.354844 212.03859)">131K-token sampling, SM120 &amp; SM103</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14"/>
+     <g id="text_11">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(48.835 230.598351)">Block Top-K pairs · k=22 &amp; k=64</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(33.532344 240.800011)">MoE &amp; sparse attn, SM120 &amp; SM103</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_15"/>
+     <g id="text_12">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(78.319375 259.359772)">Block Top-K pairs · k=512</text>
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172631" transform="translate(55.150234 269.562096)">2,048-item sparse attn, SM120</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 192.96 80.75761
+L 350.733913 80.75761
+L 350.733913 95.713721
+L 192.96 95.713721
+z
+" clip-path="url(#pdf94d1ff81)" style="fill: #76b900"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 192.96 109.519363
+L 350.733913 109.519363
+L 350.733913 124.475474
+L 192.96 124.475474
+z
+" clip-path="url(#pdf94d1ff81)" style="fill: #76b900"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 192.96 138.281116
+L 350.733913 138.281116
+L 350.733913 153.237227
+L 192.96 153.237227
+z
+" clip-path="url(#pdf94d1ff81)" style="fill: #76b900"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 192.96 167.042869
+L 350.733913 167.042869
+L 350.733913 181.99898
+L 192.96 181.99898
+z
+" clip-path="url(#pdf94d1ff81)" style="fill: #76b900"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 192.96 195.804622
+L 353.889391 195.804622
+L 353.889391 210.760733
+L 192.96 210.760733
+z
+" clip-path="url(#pdf94d1ff81)" style="fill: #76b900"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 192.96 224.566375
+L 350.733913 224.566375
+L 350.733913 239.522486
+L 192.96 239.522486
+z
+" clip-path="url(#pdf94d1ff81)" style="fill: #76b900"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 192.96 253.328127
+L 396.488348 253.328127
+L 396.488348 268.284239
+L 192.96 268.284239
+z
+" clip-path="url(#pdf94d1ff81)" style="fill: #76b900"/>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172631" x="350.733913" y="69.53588" transform="rotate(-0 350.733913 69.53588)">nvcc -O3 C++ CUB (1.00×)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172631" x="356.256" y="90.46965" transform="rotate(-0 356.256 90.46965)">1.00×  ·  8.16 vs. 8.16 µs</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172631" x="356.256" y="119.231403" transform="rotate(-0 356.256 119.231403)">1.00×  ·  26.62 vs. 26.62 µs</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172631" x="356.256" y="147.993156" transform="rotate(-0 356.256 147.993156)">1.00×  ·  14.3–26.6 µs (12/12)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172631" x="356.256" y="176.754909" transform="rotate(-0 356.256 176.754909)">1.00×  ·  0.98×–1.05× range</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172631" x="359.411478" y="205.516662" transform="rotate(-0 359.411478 205.516662)">1.02×  ·  592 vs. 604 µs (RTX)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172631" x="356.256" y="234.278415" transform="rotate(-0 356.256 234.278415)">1.00×  ·  32.8 &amp; 92.2 µs</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172631" x="402.010435" y="263.040168" transform="rotate(-0 402.010435 263.040168)">1.29×  ·  112.6 vs. 145.4 µs</text>
+   </g>
+   <g id="line2d_16">
+    <path d="M 350.733913 75.292876
+L 350.733913 277.488
+" clip-path="url(#pdf94d1ff81)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #172631; stroke-width: 1.1"/>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172631" x="20.16" y="20.304" transform="rotate(-0 20.16 20.304)">C++ CUB performance parity via link-time LTO-IR inlining</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536671" x="20.16" y="38.5776" transform="rotate(-0 20.16 38.5776)">NVIDIA RTX PRO 6000 Blackwell (SM120) &amp; NVIDIA GB300 (SM103)  ·  NVBench vs. nvcc -O3 C++ CUB</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #467800" x="555.84" y="20.304" transform="rotate(-0 555.84 20.304)">1.00× C++ parity</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536671" x="20.16" y="327.5712" transform="rotate(-0 20.16 327.5712)">Warm NVBench timings; each specialization compiles through NVRTC to LTO-IR and inlines into the CuTe kernel cubin.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdf94d1ff81">
+   <rect x="192.96" y="60.912" width="362.88" height="216.576"/>
+  </clipPath>
+ </defs>
+</svg>
